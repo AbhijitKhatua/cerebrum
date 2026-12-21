@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "30d21b75282743dd",
+    "type": "split",
+    "children": [
+      {
+        "id": "bf256a283da2fb54",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9b0687bd208dd11d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/Javascript/Date/Temporal.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Temporal"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "083637ac2317e909",
+    "type": "split",
+    "children": [
+      {
+        "id": "07d75d1234ae2e8c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d75ad9d10399b6fc",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "15662cdcb7f9e970",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cabc70d124ee4bc6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "14e11f96d9b58711",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "45199f173d56a0ab",
+    "type": "split",
+    "children": [
+      {
+        "id": "483f33ff4e3068c8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0be98ca4eda98b7b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "content/Javascript/Date/Temporal.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "819dd7c7cb861a8c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "content/CLI/Unix CLI commands.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "a227354698366fd8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4a144995177fdb1f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d2468cda1c34ffaa",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "content/Javascript/Date/Temporal.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "9b0687bd208dd11d",
+  "lastOpenFiles": [
+    "content/Javascript/Date/Temporal.md",
+    "content/Javascript/Date/Untitled.base",
+    "content/Javascript/Date/Date Object.md",
+    "2026-12-22.md",
+    "Untitled.base",
+    "content/Javascript/Date/Formatting Date.md",
+    "content/Javascript/Booleans & Numbers/Arithmetic Operators.md",
+    "content/Javascript/Booleans & Numbers/Binary Logical Operators.md",
+    "content/Javascript/Booleans & Numbers/Operators.md",
+    "content/Javascript/Booleans & Numbers/Ternary Operator.md",
+    "content/CLI/Unix CLI commands.md",
+    "content/Javascript/JavaScript.md",
+    "content/Javascript/Booleans & Numbers/Booleans.md",
+    "content/Excalidraw/CSS.excalidraw.md",
+    "content/Cerebrum.md",
+    "Untitled.md"
+  ]
+}
