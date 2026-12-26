@@ -91,6 +91,7 @@ greetings("Anna"); // Hello, Anna!
 [[Scope in Javascript]]
 [[Callback Functions]]
 [[Higher order Functions]]
+[[Debounce & Throttle]]
 [[Method chaining]]
 
 ## [Defining functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions#defining_functions)
